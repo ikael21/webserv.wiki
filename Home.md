@@ -2,14 +2,7 @@
 ## Задача
 Написать асинхронный веб-сервер (на чистом C++) для обслуживания статичных сайтов, без использования дополнительных потоков/процессов (кроме обработки CGI).
 
-Рекомендуется к просмотру: ​​[Web Server Concepts and Examples](https://www.youtube.com/watch?v=9J1nJOivdyw)
-## Про HTTP
-Протокол (набор правил, инструкций) , в соответствии с которым передаются данные до сервера (HTTP-запрос) и обратно от сервера (HTTP-ответ). Подробней [тут](https://developer.mozilla.org/ru/docs/Web/HTTP/Messages).<br>
-**Что за данные?**<br>
-Обычный текст, который легко читается человеком.
-Пример, с использованием [curl](https://ru.wikipedia.org/wiki/CURL), флаг `-v` для вывода дополнительной информации (какой запрос отправлен, какой ответ принят, как раз то что нужно):
-
-<img width="950" alt="image5" src="https://user-images.githubusercontent.com/83520969/163840750-2a7c7dbe-1794-4454-8bd3-8f86fcd12e88.png">
+## [Про HTTP](https://github.com/ikael21/webserv/wiki/%D0%9F%D1%80%D0%BE-HTTP)
 
 ## Про ввод/вывод (I/O)
 ![image1](https://user-images.githubusercontent.com/83520969/163841025-28827071-8269-4025-9503-ee061e6b2b0b.png) <br>
